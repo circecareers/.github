@@ -1,13 +1,21 @@
 # Circe Careers
 
-[Circe Careers](https://circecareer.com) brings U.S.-based engineers together in small teams called pods. A project lead agrees on a clear acceptance test with the client. A primary engineer works in the client's repository and leaves a handoff so a teammate can pick up the next step.
+[Managed engineering pods](https://circecareer.com/#managed-pods) · [About us](https://circecareer.com/about) · [Join our network](https://circecareer.com/joinus)
 
-## Inside a sprint
+[Circe Careers](https://circecareer.com) brings U.S.-based engineers together in small teams called pods. A project lead agrees on an acceptance test with the client. The primary engineer works in the client's repository and records what changed, what passed and what a teammate should do next.
 
-Imagine a customer placing an order just before midnight. Which day's sales report should include it? That decision belongs in the ticket before anyone writes a query.
+## Follow a change from ticket to handoff
 
-- [Engineering standards](https://github.com/circecareers/engineering-standards) walks through the review checklist and a sample handoff.
-- [Sample engineering projects](https://github.com/circecareers/sample-engineering-projects) shows how to test a reporting window and reconcile the results using fictional orders.
-- [Careers](https://github.com/circecareers/careers) helps engineers prepare a work sample and find current opportunities.
+Which daily report should include a sale made at midnight? Our public examples use a fictional store to show how a team can turn that question into a test.
 
-[Explore managed pods](https://circecareer.com/#managed-pods) · [Join our network](https://circecareer.com/joinus)
+| Start here | What you can do |
+| --- | --- |
+| [Engineering standards](https://github.com/circecareers/engineering-standards) | Define the boundary, review a change and write a handoff. |
+| [Sample engineering projects](https://github.com/circecareers/sample-engineering-projects) | Run two Python examples and test repeated imports and midnight sales. |
+| [Careers](https://github.com/circecareers/careers) | Prepare a work sample and find the private application form. |
+
+## Work with us
+
+**For teams** · [Explore managed pods](https://circecareer.com/#managed-pods) to see how project leads, engineers and backup teammates share a sprint.
+
+**For engineers** · [Review roles and apply](https://circecareer.com/joinus) through the website. Keep application materials and client information out of public GitHub discussions.
